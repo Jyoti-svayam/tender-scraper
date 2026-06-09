@@ -1,0 +1,47 @@
+2026-06-09 14:21:46,935 [INFO] ==================================================
+2026-06-09 14:21:46,936 [INFO] Scraper started: 2026-06-09 14:21:46
+2026-06-09 14:21:47,299 [INFO] --- Running gem scraper ---
+2026-06-09 14:21:47,299 [INFO] Opening gem.gov.in...
+2026-06-09 14:21:51,720 [INFO] [GeM] Found 0 rows
+2026-06-09 14:21:51,721 [INFO] [gem] 0 total | 0 NEW
+2026-06-09 14:21:51,721 [INFO] --- Running eprocure scraper ---
+2026-06-09 14:21:51,721 [INFO] Opening eprocure.gov.in...
+2026-06-09 14:21:55,224 [INFO] [eProcure] Found 13 rows
+2026-06-09 14:21:55,225 [INFO] [eprocure] 1 total | 1 NEW
+2026-06-09 14:21:55,225 [INFO] Saved 1 tenders to tender_data/tenders_eprocure_2026-06-09.json
+2026-06-09 14:21:55,257 [INFO] Done. Total new tenders: 1
+2026-06-09 14:21:55,257 [INFO] ==================================================
+2026-06-09 14:28:07,188 [INFO] --- Cron job started: 2026-06-09 14:28:07 ---
+2026-06-09 14:28:07,188 [INFO] ==================================================
+2026-06-09 14:28:07,188 [INFO] Scraper started: 2026-06-09 14:28:07
+2026-06-09 14:28:07,555 [INFO] --- Running gem scraper ---
+2026-06-09 14:28:07,555 [INFO] Opening gem.gov.in...
+2026-06-09 14:28:11,971 [INFO] [GeM] Found 0 rows
+2026-06-09 14:28:11,971 [INFO] [gem] 0 total | 0 NEW
+2026-06-09 14:28:11,971 [INFO] --- Running eprocure scraper ---
+2026-06-09 14:28:11,971 [INFO] Opening eprocure.gov.in...
+2026-06-09 14:28:15,461 [INFO] [eProcure] Found 13 rows
+2026-06-09 14:28:15,461 [INFO] [eprocure] 1 total | 0 NEW
+2026-06-09 14:28:15,492 [INFO] Done. Total new tenders: 0
+2026-06-09 14:28:15,492 [INFO] ==================================================
+2026-06-09 14:28:15,492 [INFO] No new tenders this run
+2026-06-09 14:28:15,492 [INFO] --- Cron job complete ---
+
+2026-06-09 15:00:02,017 [INFO] --- Cron job started: 2026-06-09 15:00:02 ---
+2026-06-09 15:00:02,017 [INFO] ==================================================
+2026-06-09 15:00:02,017 [INFO] Scraper started: 2026-06-09 15:00:02
+2026-06-09 15:00:02,391 [INFO] --- Running gem scraper ---
+2026-06-09 15:00:02,391 [INFO] Opening gem.gov.in...
+2026-06-09 15:00:06,766 [INFO] [GeM] Found 0 rows
+2026-06-09 15:00:06,766 [INFO] [gem] 0 total | 0 NEW
+2026-06-09 15:00:06,767 [INFO] --- Running eprocure scraper ---
+2026-06-09 15:00:06,767 [INFO] Opening eprocure.gov.in...
+2026-06-09 15:00:10,258 [INFO] [eProcure] Found 13 rows
+2026-06-09 15:00:10,258 [INFO] [eprocure] 1 total | 1 NEW
+2026-06-09 15:00:10,258 [INFO] Saved 1 tenders to tender_data/tenders_eprocure_2026-06-09.json
+2026-06-09 15:00:10,291 [INFO] Done. Total new tenders: 1
+2026-06-09 15:00:10,291 [INFO] ==================================================
+2026-06-09 15:00:10,291 [INFO] 1 new tenders found this run
+2026-06-09 15:00:10,291 [INFO]   [eprocure.gov.in] 1. Establishment of CRIYN, Kasaragod, Kerala
+2026-06-09 15:00:10,291 [INFO] --- Cron job complete ---
+
